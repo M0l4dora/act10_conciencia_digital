@@ -1,0 +1,16 @@
+# Ejecutables y archivos temporales
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+*.log
+
+# Entornos de desarrollo
+.vscode/
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

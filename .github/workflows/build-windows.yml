@@ -1,0 +1,28 @@
+name: Compilar ejecutable de Windows
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Configurar MSYS2 y MinGW-w64
+        uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          update: true
+          install: mingw-w64-x86_64-gcc
+      - name: Compilar
+        shell: msys2 {0}
+        run: g++ -std=c++17 -O2 -Wall -Wextra src/main.cpp -o juegodenaves.exe
+      - name: Publicar ejecutable
+        uses: actions/upload-artifact@v4
+        with:
+          name: juegodenaves-windows-x64
+          path: juegodenaves.exe
+          if-no-files-found: error
