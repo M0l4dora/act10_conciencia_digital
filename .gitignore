@@ -14,8 +14,3 @@
 # Archivos del sistema
 .DS_Store
 Thumbs.db
-
-# Temporales locales de act10
-_imgs/
-_pdf.txt
-docs/make_report.py

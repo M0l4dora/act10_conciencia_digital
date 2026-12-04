@@ -13,6 +13,7 @@ Simulador de normativa de celulares en el aula (Ley 15.678).
 - `src/ley_celulares.cpp`: código fuente en C++.
 - `src/ley_celulares.exe`: ejecutable para Windows.
 - `docs/InformeEEST1_LPR2026_ACT10_Ley_Fricker_v1.0.0.pdf`: informe APA v7.
+- `_imgs/diagrama_de_flujo_a_mano.jpg`: diagrama de flujo realizado a mano.
 - `capturas/`: capturas de ejecución del programa.
 
 ### Compilación
