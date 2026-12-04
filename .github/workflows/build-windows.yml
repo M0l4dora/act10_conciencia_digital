@@ -1,4 +1,4 @@
-name: Compilar ejecutable de Windows
+name: Compilar Actividad 10 - Windows
 
 on:
   push:
@@ -19,10 +19,10 @@ jobs:
           install: mingw-w64-x86_64-gcc
       - name: Compilar
         shell: msys2 {0}
-        run: g++ -std=c++17 -O2 -Wall -Wextra src/main.cpp -o juegodenaves.exe
+        run: g++ -std=c++17 -O2 -Wall -Wextra -pedantic -static src/ley_celulares.cpp -o ley_celulares.exe
       - name: Publicar ejecutable
         uses: actions/upload-artifact@v4
         with:
-          name: juegodenaves-windows-x64
-          path: juegodenaves.exe
+          name: act10-windows-x64
+          path: ley_celulares.exe
           if-no-files-found: error

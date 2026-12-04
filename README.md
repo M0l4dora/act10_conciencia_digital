@@ -1,8 +1,8 @@
-﻿# Repositorio de actividades - Julian Fricker
+﻿# Repositorio de actividades - Julián Fricker
 
 Repositorio para actividades de Laboratorio de Programación.
 
-- Alumno: Julian Fricker
+- Alumno: Julián Fricker
 - Profesor: Yamil Ganduglia
 - Escuela: E.E.S.T. N.º 1 "Eduardo Ader"
 
@@ -11,9 +11,9 @@ Repositorio para actividades de Laboratorio de Programación.
 Simulador de normativa de celulares en el aula (Ley 15.678).
 
 - `src/ley_celulares.cpp`: código fuente en C++.
-- `src/ley_celulares.exe` / `ley_celulares.exe`: ejecutable Windows.
-- `docs/InformeEEST1_LPR2026_ACT10_Ley_Fricke_v1.0.0.pdf`: informe APA v7.
-- `docs/diagrama_flujo.png`: diagrama de flujo.
+- `src/ley_celulares.exe`: ejecutable para Windows.
+- `docs/InformeEEST1_LPR2026_ACT10_Ley_Fricker_v1.0.0.pdf`: informe APA v7.
+- `capturas/`: capturas de ejecución del programa.
 
 ### Compilación
 
@@ -23,4 +23,4 @@ g++ -std=c++17 -O2 -Wall -Wextra -pedantic -static -o ley_celulares.exe src/ley_
 
 ## Repositorio
 
-https://github.com/M0l4dora/juegodenaves.git
+https://github.com/M0l4dora/act10_conciencia_digital.git

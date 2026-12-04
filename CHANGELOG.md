@@ -1,10 +1,8 @@
 # Historial de cambios
 
-## [1.0.0] - 2026-12-03
-- Implementación del juego de naves con las clases Nave, Asteroide y Bala.
-- Encapsulamiento de los atributos y validación de vidas.
-- Gestión de balas y asteroides mediante contenedores de objetos, sin punteros dinámicos.
-- Corrección de límites, colisiones y eliminación segura de elementos.
-- Incorporación del disparo triple con tecla E y tiempo de espera.
-- Entrada del nombre mediante getline y cierre controlado de la partida.
-- Documentación inicial, manuales e informe APA 7.
+## [1.0.0] - 2026-12-04
+- Implementación del simulador de normativa de celulares en el aula (Ley 15.678).
+- Lógica condicional en C++ para autorización pedagógica, emergencia validada y restricción.
+- Validación de entradas para evitar cierres inesperados ante datos inválidos.
+- Informe APA v7 en PDF con reflexión, cuestionario, código y referencias.
+- Capturas de ejecución y ejecutable para Windows.
